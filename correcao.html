@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Cadastro</title>
+    <link rel="stylesheet" href="correcao.css"> 
+</head>
+<body>
+    <div class="card">
+        <h2>Cadastro</h2>
+        <form id="formCadastro" onsubmit="return validarFormulario(event)"> 
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha">
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" maxlength="9"> 
+
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" name="idade" min="5" max="130"> 
+
+            <div class="actions">
+                <input type="submit" value="Cadastrar"> 
+                <button type="button" onclick="limparFormulario()">Limpar</button>
+            </div>
+        </form>
+    </div>
+    <script src="correcao.js"></script> 
+</body>
+</html>
